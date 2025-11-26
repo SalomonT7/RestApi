@@ -1,0 +1,82 @@
+[
+  {
+    "ContainingType": "ApplicantsApi.Controllers.ApplicantsController",
+    "Method": "CreateApplicant",
+    "RelativePath": "api/Applicants",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicantsApi.Models.Requests.CreateApplicantRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApplicantsApi.Controllers.ApplicantsController",
+    "Method": "ApplicantsByState",
+    "RelativePath": "api/Applicants/by-state",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicantsApi.Models.Requests.ApplicantsByStateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApplicantsApi.Controllers.ApplicantsController",
+    "Method": "DeleteApplicant",
+    "RelativePath": "api/Applicants/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicantsApi.Models.Requests.DeleteApplicantRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApplicantsApi.Controllers.ApplicantsController",
+    "Method": "FilterApplicants",
+    "RelativePath": "api/Applicants/filter",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicantsApi.Models.Requests.FilterApplicantsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApplicantsApi.Controllers.ApplicantsController",
+    "Method": "UpdateEmail",
+    "RelativePath": "api/Applicants/update-email",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicantsApi.Models.Requests.UpdateEmailRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
